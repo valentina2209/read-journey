@@ -1,85 +1,151 @@
 📚 Read Journey — Tracker for Your Reading Progress
-Read Journey — це сучасний веб-застосунок для відстеження прочитаних книг, ведення власної бібліотеки та аналізу статистики читання. Проєкт побудований на React з використанням архітектурного підходу Feature-Sliced Design (FSD).
 
-🚀 Технологічний стек
-Frontend: React (Vite)
+Read Journey — це сучасний веб-застосунок для відстеження прочитаних книг, ведення власної бібліотеки та аналізу статистики читання.
 
-State Management: Redux Toolkit + Redux Persist
+Застосунок дозволяє керувати своїм списком книг, фіксувати прогрес читання та отримувати наочну статистику.
+Проєкт побудований на React з використанням архітектури Feature-Sliced Design (FSD) для масштабованості та чистої структури коду.
 
-Routing: React Router DOM
+✨ Основні можливості
+🔐 Авторизація та доступ
+Реєстрація
 
-Forms & Validation: React Hook Form + Yup
+валідація полів Name / Email / Password
 
-API: Axios
+пароль мінімум 7 символів
 
-Styling: CSS Modules
+автоматичний вхід після успішної реєстрації
 
-Notifications: React Hot Toast
+Логін
 
-Architecture: Feature-Sliced Design (FSD)
+перевірка облікових даних
 
-🛠 Функціонал проєкту
-🔐 Авторизація та Доступ
-Реєстрація: Валідація даних (Name, Email, Password >= 7 символів). Автоматичний вхід після успішної реєстрації.
+збереження токена у localStorage
 
-Логінізація: Перевірка облікових даних, збереження токенів у localStorage.
+Приватні маршрути
 
-Приватні роути: Тільки авторизовані користувачі мають доступ до бібліотеки та статистики.
+Тільки авторизовані користувачі мають доступ до:
 
-📖 Сторінки для авторизованих користувачів
-Recommended Page (/recommended):
+бібліотеки
 
-Перегляд списку рекомендованих книг.
+сторінки читання
 
-Фільтрація за назвою та автором.
+статистики
 
-Серверна пагінація.
+📖 Сторінки застосунку
+📚 Recommended Page (/recommended)
 
-Додавання книг до власної бібліотеки через модальне вікно.
+Сторінка рекомендованих книг:
 
-My Library (/library):
+перегляд списку книг
 
-Додавання власних книг вручну.
+фільтрація за назвою та автором
 
-Фільтрація книг за статусом (Unread, In progress, Done).
+серверна пагінація
 
-Видалення книг.
+можливість додати книгу до власної бібліотеки
 
-Можливість розпочати читання обраної книги.
+модальне вікно додавання книги
 
-Reading Page (/reading):
+📖 My Library (/library)
 
-Контроль процесу читання (Start/Stop).
+Персональна бібліотека користувача:
 
-Diary: Щоденник подій з датами, часом та відсотком прочитаного.
+додавання власних книг
 
-Statistics: Графічне відображення прогресу читання.
+фільтрація за статусом:
 
-📂 Структура проекту (FSD)
-Plaintext
+Unread
+In progress
+Done
+
+видалення книг
+
+можливість розпочати читання
+
+📊 Reading Page (/reading)
+
+Контроль процесу читання:
+
+Start / Stop Reading
+
+можливість фіксувати початок та завершення читання.
+
+Diary
+
+щоденник читання з:
+
+датою
+
+часом
+
+відсотком прочитаного
+
+Statistics
+
+графічна статистика прогресу читання.
+
+🛠 Tech Stack
+Technology Description
+⚛️ React (Vite) UI framework
+🧠 Redux Toolkit State management
+💾 Redux Persist Збереження стану
+🧭 React Router DOM Routing
+📋 React Hook Form Робота з формами
+✅ Yup Валідація
+🌐 Axios Робота з API
+🎨 CSS Modules Стилізація
+🔔 React Hot Toast Сповіщення
+🧩 Feature-Sliced Design Архітектура
+🏗 Архітектура (Feature-Sliced Design)
+
+Проєкт організований за методологією Feature-Sliced Design, що дозволяє:
+
+легко масштабувати застосунок
+
+підтримувати чисту архітектуру
+
+розділяти бізнес-логіку
+
 src/
-├── app/ # Провайдери (Redux, Router), глобальні стилі
-├── pages/ # Сторінки додатку (Register, Login, Library, etc.)
-├── widgets/ # Складні компоненти (Header, Dashboard)
-├── features/ # Взаємодії (AuthForm, AddBook, Filters)
-├── entities/ # Бізнес-сутності (User, Book) — логіка Redux та API
-└── shared/ # Перевикористовувані компоненти (Button, Input, UI-kit, Axios instance)
-🚦 Як запустити проект локально
-Клонувати репозиторій:
 
-Bash
-git clone https://github.com/YOUR_USERNAME/read-journey.git
-Встановити залежності:
+app/ # провайдери (Redux, Router), глобальні стилі
+pages/ # сторінки застосунку
+widgets/ # великі UI блоки (Header, Dashboard)
+features/ # взаємодії користувача (AuthForm, AddBook, Filters)
+entities/ # бізнес-сутності (User, Book) — Redux + API
+shared/ # UI-kit, перевикористовувані компоненти, Axios instance
+🚀 Запуск проєкту локально
 
-Bash
-npm install
-Запустити режим розробки:
+1. Клонувати репозиторій
+   git clone https://github.com/YOUR_USERNAME/read-journey.git
+2. Перейти у папку проєкту
+   cd read-journey
+3. Встановити залежності
+   npm install
+4. Запустити проєкт
+   npm run dev
 
-Bash
-npm run dev
-Відкрити в браузері: http://localhost:5173
+Відкрити в браузері:
 
+http://localhost:5173
 🔗 Ресурси
-Макет у Figma: Read Journey Design
 
-Backend API Documentation: Swagger UI
+🎨 Figma Design
+
+Read Journey Design
+
+📡 Backend API
+
+Swagger UI
+
+📈 Мета проєкту
+
+Read Journey допомагає користувачам:
+
+систематизувати читання
+
+аналізувати прогрес
+
+мотивувати себе читати більше
+
+📖 Track your reading. Understand your progress. Grow every day.
