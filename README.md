@@ -1,16 +1,85 @@
-# React + Vite
+📚 Read Journey — Tracker for Your Reading Progress
+Read Journey — це сучасний веб-застосунок для відстеження прочитаних книг, ведення власної бібліотеки та аналізу статистики читання. Проєкт побудований на React з використанням архітектурного підходу Feature-Sliced Design (FSD).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Технологічний стек
+Frontend: React (Vite)
 
-Currently, two official plugins are available:
+State Management: Redux Toolkit + Redux Persist
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Routing: React Router DOM
 
-## React Compiler
+Forms & Validation: React Hook Form + Yup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+API: Axios
 
-## Expanding the ESLint configuration
+Styling: CSS Modules
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Notifications: React Hot Toast
+
+Architecture: Feature-Sliced Design (FSD)
+
+🛠 Функціонал проєкту
+🔐 Авторизація та Доступ
+Реєстрація: Валідація даних (Name, Email, Password >= 7 символів). Автоматичний вхід після успішної реєстрації.
+
+Логінізація: Перевірка облікових даних, збереження токенів у localStorage.
+
+Приватні роути: Тільки авторизовані користувачі мають доступ до бібліотеки та статистики.
+
+📖 Сторінки для авторизованих користувачів
+Recommended Page (/recommended):
+
+Перегляд списку рекомендованих книг.
+
+Фільтрація за назвою та автором.
+
+Серверна пагінація.
+
+Додавання книг до власної бібліотеки через модальне вікно.
+
+My Library (/library):
+
+Додавання власних книг вручну.
+
+Фільтрація книг за статусом (Unread, In progress, Done).
+
+Видалення книг.
+
+Можливість розпочати читання обраної книги.
+
+Reading Page (/reading):
+
+Контроль процесу читання (Start/Stop).
+
+Diary: Щоденник подій з датами, часом та відсотком прочитаного.
+
+Statistics: Графічне відображення прогресу читання.
+
+📂 Структура проекту (FSD)
+Plaintext
+src/
+├── app/ # Провайдери (Redux, Router), глобальні стилі
+├── pages/ # Сторінки додатку (Register, Login, Library, etc.)
+├── widgets/ # Складні компоненти (Header, Dashboard)
+├── features/ # Взаємодії (AuthForm, AddBook, Filters)
+├── entities/ # Бізнес-сутності (User, Book) — логіка Redux та API
+└── shared/ # Перевикористовувані компоненти (Button, Input, UI-kit, Axios instance)
+🚦 Як запустити проект локально
+Клонувати репозиторій:
+
+Bash
+git clone https://github.com/YOUR_USERNAME/read-journey.git
+Встановити залежності:
+
+Bash
+npm install
+Запустити режим розробки:
+
+Bash
+npm run dev
+Відкрити в браузері: http://localhost:5173
+
+🔗 Ресурси
+Макет у Figma: Read Journey Design
+
+Backend API Documentation: Swagger UI
