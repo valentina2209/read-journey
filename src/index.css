@@ -1,0 +1,74 @@
+:root {
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "DM Sans", sans-serif;
+
+  --light-grey: #686868;
+  --grey: #262626;
+  --dark-grey: #1f1f1f;
+  --white: #f9f9f9;
+  --background: #141414;
+  --blue: #4f92f7;
+  --green: #30b94d;
+}
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: var(--white);
+  /* border: 1px solid red; */
+}
+
+a {
+  text-decoration: none;
+}
+button {
+  cursor: pointer;
+}
+ol,
+ul {
+  list-style: none;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media only screen and (max-width: 392.5px) {
+  .container {
+    padding: 8px;
+  }
+}
+@media only screen and (min-width: 393px) {
+  .container {
+    padding: 16px;
+    max-width: 393px;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .container {
+    padding: 0 32px;
+    max-width: 768px;
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .container {
+    padding: 0 108px;
+    max-width: 1440px;
+  }
+}
